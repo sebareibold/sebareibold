@@ -3,14 +3,19 @@
 
 ### About Me
 
-I am an **AI & Software Engineer** and 5th-year **Computer Science** student at the **National University of Comahue**, holding the intermediate degree of **University Programming Analyst**.
+I'm an **AI & Software Engineer** and a fifth-year **Computer Science** student at the **National University of Comahue** (Argentina).
 
-I currently work in the **provincial public sector**, developing and maintaining **web applications, APIs, and large-scale AI agents and conversational systems** for digital citizen services.
+I work for the **Government of Neuquén Province**, building **AI agents, web platforms and APIs** for digital citizen services. I use an LLM only where it adds real value, and deterministic logic where precision matters.
 
-My work covers **software development, system architecture, API development, integrations, infrastructure, and the evolution of existing platforms**, working with technologies such as **React, TypeScript, Node.js, Laravel, PHP, NestJS, FastAPI, and Python**.
+This year I also trained **neural networks and CNNs** with TensorFlow and Keras, and worked with real data from **Tecfield**, an Oil & Gas services company, to predict how long route deviations last. Our best model cut the error by **16%** against the baseline.
 
-My current focus also includes **Artificial Intelligence**, particularly **LLMs, RAG, and Multi-Agent architectures**, as well as their application to real-world systems.
+I'm also a **Teaching Assistant** in programming at the university.
 
-Alongside my professional work, I am a **Teaching Assistant** in the Programming Department at UNCo, where I teach programming fundamentals using **Java** and **PHP**.
+### Tech Stack
 
-I enjoy working at the intersection of **software engineering, system design, infrastructure, and applied AI**, building practical, scalable, and reliable solutions.
+- **AI:** LLMs, RAG, multi-agent systems, LangGraph, LangChain
+- **Machine Learning:** TensorFlow, Keras, scikit-learn, XGBoost, Polars
+- **Backend:** Python, FastAPI, Node.js, NestJS, Laravel
+- **Frontend:** TypeScript, React
+
+**Languages:** Spanish (native), English (B2, Cambridge B2 First)
