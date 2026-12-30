@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sebastian Alejandro Reibold</h1>
+<p align="center"><img src="header.svg" width="100%" alt="Hi, I'm Sebastian Alejandro Reibold"></p>
 <h3 align="center">AI & Software Engineer | Computer Science Student (5th year)</h3>
 
 ### About Me
