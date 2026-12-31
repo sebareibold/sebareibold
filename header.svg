@@ -6,23 +6,25 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 .p{stroke:#56d364;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:12 200;animation:p 2.8s linear infinite}
 .n{fill:#0e4429;stroke:#26a641;stroke-width:1.5;animation:n 2.8s ease-in-out infinite}
 .h{fill:#39d353;opacity:0;animation:h 2.8s ease-in-out infinite}
-.l{opacity:0;animation:l 15s linear infinite}
+.l{opacity:0;animation:l 16s linear infinite}
 .k{animation:k .9s steps(1) infinite}
 .w{animation:w 5s linear infinite}
 .s{animation:s 6s ease-in-out infinite}
 @keyframes p{0%{stroke-dashoffset:12}25%,100%{stroke-dashoffset:-200}}
 @keyframes n{0%,34%,100%{fill:#0e4429}12%{fill:#39d353}}
 @keyframes h{0%,34%,100%{opacity:0}12%{opacity:.28}}
-@keyframes l{0%,32.5%{opacity:1}33.3%,100%{opacity:0}}
+@keyframes l{0%,24.8%{opacity:1}25%,100%{opacity:0}}
 @keyframes k{50%{opacity:0}}
 @keyframes w{from{transform:translateX(-300px)}to{transform:translateX(920px)}}
 @keyframes s{0%,35%{transform:translateX(-160px)}80%,100%{transform:translateX(560px)}}
-.c0{animation:c0 15s infinite}
-@keyframes c0{0%{transform:translateX(0);animation-timing-function:steps(22)}8.8%,33%{transform:translateX(277px)}33.4%,100%{transform:translateX(0)}}
-.c1{animation:c1 15s infinite}
-@keyframes c1{0%{transform:translateX(0);animation-timing-function:steps(32)}12.8%,33%{transform:translateX(403px)}33.4%,100%{transform:translateX(0)}}
-.c2{animation:c2 15s infinite}
-@keyframes c2{0%{transform:translateX(0);animation-timing-function:steps(31)}12.4%,33%{transform:translateX(391px)}33.4%,100%{transform:translateX(0)}}
+.c0{animation:c0 16s infinite}
+@keyframes c0{0%{transform:none;animation-timing-function:steps(32)}8%{transform:translateX(403px)}19%{transform:translateX(403px);animation-timing-function:steps(32)}23.5%,100%{transform:none}}
+.c1{animation:c1 16s infinite}
+@keyframes c1{0%{transform:none;animation-timing-function:steps(34)}8%{transform:translateX(428px)}19%{transform:translateX(428px);animation-timing-function:steps(34)}23.5%,100%{transform:none}}
+.c2{animation:c2 16s infinite}
+@keyframes c2{0%{transform:none;animation-timing-function:steps(29)}8%{transform:translateX(365px)}19%{transform:translateX(365px);animation-timing-function:steps(29)}23.5%,100%{transform:none}}
+.c3{animation:c3 16s infinite}
+@keyframes c3{0%{transform:none;animation-timing-function:steps(28)}8%{transform:translateX(353px)}19%{transform:translateX(353px);animation-timing-function:steps(28)}23.5%,100%{transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.f{opacity:1}.c,.s,.w,.p{display:none}}
 </style>
 <defs>
@@ -58,9 +60,11 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <text x="44" y="143" font-size="18" fill="#c9d1d9" textLength="506" lengthAdjust="spacingAndGlyphs">AI &amp; Software Engineer | Computer Science Student (5th year)</text>
 <g transform="translate(0 12)">
 <g clip-path="url(#t)">
-<g class="l f" style="animation-delay:0s"><text class="m" x="44" y="174" textLength="277">RAG and multi-agent AI</text><g class="c c0" style="animation-delay:0s"><rect x="42" y="152" width="482" height="32" fill="#0d1117"/><rect class="k" x="46" y="155" width="11" height="24" fill="#39d353"/></g></g>
-<g class="l" style="animation-delay:5s"><text class="m" x="44" y="174" textLength="403">I build AI agents for production</text><g class="c c1" style="animation-delay:5s"><rect x="42" y="152" width="482" height="32" fill="#0d1117"/><rect class="k" x="46" y="155" width="11" height="24" fill="#39d353"/></g></g>
-<g class="l" style="animation-delay:10s"><text class="m" x="44" y="174" textLength="391">Machine Learning with real data</text><g class="c c2" style="animation-delay:10s"><rect x="42" y="152" width="482" height="32" fill="#0d1117"/><rect class="k" x="46" y="155" width="11" height="24" fill="#39d353"/></g></g>
+<text class="m" x="44" y="174" style="fill:#8b949e">&gt;</text>
+<g class="l f" style="animation-delay:0s"><text class="m" x="69" y="174" textLength="403">AI agents with LangGraph and RAG</text><g class="c c0" style="animation-delay:0s"><rect x="67" y="152" width="482" height="32" fill="#0d1117"/><rect class="k" x="71" y="155" width="11" height="24" fill="#39d353"/></g></g>
+<g class="l" style="animation-delay:4s"><text class="m" x="69" y="174" textLength="428">Full-stack: React, NestJS, Laravel</text><g class="c c1" style="animation-delay:4s"><rect x="67" y="152" width="482" height="32" fill="#0d1117"/><rect class="k" x="71" y="155" width="11" height="24" fill="#39d353"/></g></g>
+<g class="l" style="animation-delay:8s"><text class="m" x="69" y="174" textLength="365">Machine Learning on real data</text><g class="c c2" style="animation-delay:8s"><rect x="67" y="152" width="482" height="32" fill="#0d1117"/><rect class="k" x="71" y="155" width="11" height="24" fill="#39d353"/></g></g>
+<g class="l" style="animation-delay:12s"><text class="m" x="69" y="174" textLength="353">Teaching programming at UNCo</text><g class="c c3" style="animation-delay:12s"><rect x="67" y="152" width="482" height="32" fill="#0d1117"/><rect class="k" x="71" y="155" width="11" height="24" fill="#39d353"/></g></g>
 </g></g>
 <path fill="url(#a)" d="M44 238h829v49h-829z"/>
 <g mask="url(#q)"><path fill="url(#b)" d="M44 238h829v49h-829z"/></g>
